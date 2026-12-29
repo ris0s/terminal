@@ -1,0 +1,8 @@
+{
+  "name": "terminal-rede",
+  "version": "0.1.0",
+  "title": "Terminal de Rede",
+  "author": "Enzo",
+  "factorio_version": "2.1",
+  "description": "Adiciona um computador com icone, sprite e HUD CRT proprios."
+}
