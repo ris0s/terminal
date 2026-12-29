@@ -40,7 +40,7 @@ Este documento detalha o uso do terminal dentro do jogo.
 | `inv <id>` | Inspeciona o inventário de uma entidade em até `20` tiles (baú, entrada, saída e combustível). |
 
 ---
-Também é possível controlar computadores remotamente (entre terminais)
+## Também é possível controlar computadores remotamente (entre terminais)
 
 | Comando | Descrição |
 | :--- | :--- |
