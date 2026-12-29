@@ -31,15 +31,16 @@ Este documento detalha o uso do terminal dentro do jogo.
 | `group <name> <id1,id2,...>` | Salva uma lista de IDs em um grupo `@name`. |
 | `ungroup <name>` | Remove um grupo salvo. |
 | `groups` | Lista todos os grupos salvos e seus IDs. |
-| `export` | Exporta todos os grupos salvos em uma string `NTGRP|...`. |
-| `import <NTGRP|...>` | Importa grupos a partir de uma string gerada por `export`. |
+| `export` | Exporta todos os grupos salvos em uma string `NTGRP\|...`. |
+| `import <NTGRP\|...>` | Importa grupos a partir de uma string gerada por `export`. |
 | `copy <src> <target> [radius]` | Copia o estado `ON`/`OFF` (e a receita em `assembling-machine`) de `src` para `target`. |
 | `recipe <target> <recipe> [radius]` | Altera a receita de uma ou mais `assembling-machine` no raio informado (padrão `20`). |
 | `on <target> [radius]` | Liga as entidades alvo no raio informado (padrão `20`). |
 | `off <target> [radius]` | Desliga as entidades alvo no raio informado (padrão `20`). |
 | `inv <id>` | Inspeciona o inventário de uma entidade em até `20` tiles (baú, entrada, saída e combustível). |
 
-(entre terminais)
+---
+Também é possível controlar computadores remotamente (entre terminais)
 
 | Comando | Descrição |
 | :--- | :--- |
