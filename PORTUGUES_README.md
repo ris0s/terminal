@@ -1,3 +1,5 @@
+
+
 # Network Terminal — Referência de Comandos
 
 Este documento detalha o uso do terminal dentro do jogo.  
@@ -14,6 +16,9 @@ Este documento detalha o uso do terminal dentro do jogo.
 | `get <name>` | Lê o valor atual de um sinal específico na rede de circuitos (`0` se não existir). |
 | `set <name> <value>` | Emite um sinal (`item`, `virtual` ou `fluid`) com um valor numérico na rede. |
 | `clear` | Limpa o log da tela e apaga todos os sinais emitidos (funciona mesmo sem energia). |
+
+---
+<img width="759" height="326" alt="geral_terminal" src="https://github.com/user-attachments/assets/ba39df71-1aa3-4560-b958-c54f84ce0443" />
 
 ---
 
@@ -40,6 +45,8 @@ Este documento detalha o uso do terminal dentro do jogo.
 | `inv <id>` | Inspeciona o inventário de uma entidade em até `20` tiles (baú, entrada, saída e combustível). |
 
 ---
+<img width="760" height="325" alt="teste_comando" src="https://github.com/user-attachments/assets/fdf6310d-c96b-4397-b710-e773bea33b0a" />
+---
 ## Também é possível controlar computadores remotamente (entre terminais)
 
 | Comando | Descrição |
@@ -53,3 +60,5 @@ Este documento detalha o uso do terminal dentro do jogo.
 | `rx <channel> [signal]` | Lê todos os sinais de um canal ou apenas o valor de um sinal específico. |
 | `sync <channel> <signal>` | Espelha localmente o valor de um sinal de um canal interplanetário. |
 | `ssh <terminal_id> <command>` | Executa um comando remotamente em outro terminal com energia (sem SSH aninhado). |
+
+<img width="537" height="459" alt="Screenshot_1" src="https://github.com/user-attachments/assets/69da53c8-3b33-4a77-88d7-f1e576093513" />
