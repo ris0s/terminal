@@ -15,6 +15,7 @@ This document details the use of the terminal inside the game.
 | `clear` | Clears the screen log and resets all emitted signals (works even without power). |
 
 ---
+<img width="759" height="326" alt="geral_terminal" src="https://github.com/user-attachments/assets/ba39df71-1aa3-4560-b958-c54f84ce0443" />
 
 ## Local Commands (Same Surface)
 
