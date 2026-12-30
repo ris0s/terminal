@@ -53,3 +53,5 @@ This document details the use of the terminal inside the game.
 | `rx <channel> [signal]` | Reads all signals from a channel or only the value of a specific signal. |
 | `sync <channel> <signal>` | Mirrors the value of an interplanetary channel signal locally. |
 | `ssh <terminal_id> <command>` | Remotely runs a command on another powered terminal (nested SSH is not allowed). |
+
+<img width="537" height="459" alt="Screenshot_1" src="https://github.com/user-attachments/assets/69da53c8-3b33-4a77-88d7-f1e576093513" />
