@@ -41,6 +41,8 @@ This document details the use of the terminal inside the game.
 
 ---
 
+<img width="760" height="325" alt="teste_comando" src="https://github.com/user-attachments/assets/fdf6310d-c96b-4397-b710-e773bea33b0a" />
+
 ## Interplanetary Network (Between Terminals)
 
 | Command | Description |
